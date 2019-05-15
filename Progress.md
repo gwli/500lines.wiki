@@ -8,4 +8,13 @@ AOSA
 * [x] http://aosabook.org/en/git.html
    * 所有实现都是文件实现的，内部分object db 也都是基于文件的。
    * 并且每次操作，都需要重新计算的DAG，当然存储了不少中间变量
-   * 完全可以用一个特定文件目录结构进行你的数据库定义
+   * 完全可以用一个特定文件目录结构进行你的数据库
+* [x] http://aosabook.org/en/ffreleng.html
+   * firfox release流程机制，尽可能减少手工，就会减少出错的机会。
+      * auto tag all repo
+      * autosign 签名来防篡改
+      * auto locale repack
+    * 由于功能越多，用户越多，系统出错之后的影响也就越大，尤其是安全漏洞。更是要求发布补丁。
+    * 增量的安装更新，
+    * 更量的部分更新
+    * 以及不down机的更新。
