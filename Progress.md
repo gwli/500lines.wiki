@@ -2,6 +2,7 @@
 
 * [x] [A Continuous Integration System](http://aosabook.org/en/500L/a-continuous-integration-system.html)
 * [x] [contingent a fully dynamic build system](http://aosabook.org/en/500L/contingent-a-fully-dynamic-build-system.html)
+   * 直接利用切面编程来动态捕捉到依赖关系，这一点这种编程技巧需要好好学习。
   
 AOSA
 * [x] http://aosabook.org/en/git.html
