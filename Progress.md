@@ -21,7 +21,7 @@ AOSA
    * 流程机制灵活性，需要可以中断，并且能够从断点开始。而不是每一次都零开始。在有cache,并且还要保证cache的一致性。这个是难点
    * 优化从度量开始，最简单的流程度量，那就是邮件时间戳。
    * 在系统更新中，一个要注意时间同步的问题，并且要注意时区的问题。
- * [x][Python packaging](http://aosabook.org/en/packaging.html)
+ * [x] [Python packaging](http://aosabook.org/en/packaging.html)
    * 统一规范的meta接口，这个系统能够容，例如让apt and pip 安装包能够相互的认识等。
    * 向前兼容就是一个大坑，所以在没有稳定之前就大面积的推广，就是会死的很惨。
      * 新加不改以及这个规则很重要。
