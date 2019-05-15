@@ -9,7 +9,7 @@ AOSA
    * 所有实现都是文件实现的，内部分object db 也都是基于文件的。
    * 并且每次操作，都需要重新计算的DAG，当然存储了不少中间变量
    * 完全可以用一个特定文件目录结构进行你的数据库
-* [x] http://aosabook.org/en/ffreleng.html
+* [x] [firfox release process](http://aosabook.org/en/ffreleng.html)
    * firfox release流程机制，尽可能减少手工，就会减少出错的机会。
       * auto tag all repo
       * autosign 签名来防篡改
@@ -21,4 +21,9 @@ AOSA
    * 流程机制灵活性，需要可以中断，并且能够从断点开始。而不是每一次都零开始。在有cache,并且还要保证cache的一致性。这个是难点
    * 优化从度量开始，最简单的流程度量，那就是邮件时间戳。
    * 在系统更新中，一个要注意时间同步的问题，并且要注意时区的问题。
-   
+ * [x][Python packaging](http://aosabook.org/en/packaging.html)
+   * 统一规范的meta接口，这个系统能够容，例如让apt and pip 安装包能够相互的认识等。
+   * 向前兼容就是一个大坑，所以在没有稳定之前就大面积的推广，就是会死的很惨。
+     * 新加不改以及这个规则很重要。
+     * package,package2,package3就是这么来的
+   * 版本号的计算规则也很重要。 建立完备的 >,=,< 关系
