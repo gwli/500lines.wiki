@@ -5,6 +5,11 @@
    * 直接利用切面编程来动态捕捉到依赖关系，这一点这种编程技巧需要好好学习。
   
 AOSA
+* [x] [continus Integration](http://aosabook.org/en/integration.html)
+   * 总结当下两种 master/slave,分布式 各自的优缺点
+   * 未来发展能统一build/test protocol.
+   * 真正CI能够多个任务协作，而是一个任务简单 build/test/packaging. 
+
 * [x] http://aosabook.org/en/git.html
    * 所有实现都是文件实现的，内部分object db 也都是基于文件的。
    * 并且每次操作，都需要重新计算的DAG，当然存储了不少中间变量
