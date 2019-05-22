@@ -6,6 +6,18 @@
 * [x] [clustering-by-conensus](http://aosabook.org/en/500L/clustering-by-consensus.html)
    * 实现一个最简单的分布式网络共识的协议算法，这些是区域链中一个基本过程。
    * 难点是如何解决死锁以及收敛速度的问题
+* [x] [a simple web server](http://aosabook.org/en/500L/a-simple-web-server.html)
+   * 直接利用 python http server 类实现了，基于socket 来处理http 的基本的原语。
+   * 简单实现了list directory 与 CGI 的实现原理。
+    ```
+       def run_cgi(self, full_path):
+        cmd = "python " + full_path
+        child_stdin, child_stdout = os.popen2(cmd)
+        child_stdin.close()
+        data = child_stdout.read()
+        child_stdout.close()
+        self.send_content(data)
+    ```
   
 AOSA
 * [x] [continus Integration](http://aosabook.org/en/integration.html)
