@@ -3,6 +3,9 @@
 * [x] [A Continuous Integration System](http://aosabook.org/en/500L/a-continuous-integration-system.html)
 * [x] [contingent a fully dynamic build system](http://aosabook.org/en/500L/contingent-a-fully-dynamic-build-system.html)
    * 直接利用切面编程来动态捕捉到依赖关系，这一点这种编程技巧需要好好学习。
+* [x] [clustering-by-conensus](http://aosabook.org/en/500L/clustering-by-consensus.html)
+   * 实现一个最简单的分布式网络共识的协议算法，这些是区域链中一个基本过程。
+   * 难点是如何解决死锁以及收敛速度的问题
   
 AOSA
 * [x] [continus Integration](http://aosabook.org/en/integration.html)
