@@ -18,6 +18,11 @@
         child_stdout.close()
         self.send_content(data)
     ```
+* [x] [a web crawler with asyncio-coroutines](http://aosabook.org/en/500L/a-web-crawler-with-asyncio-coroutines.html)
+   * 并且通过python的创始人讲解coroutines的实现原理，同于python call 并且解释器在堆上的实现，并没且采用操作的栈空间，callframe记录了直last指令，可以拼复现场，实现中断执行。 
+   * 并且比较好IO密集型与CPU密集型，采用方式不一样的。
+   * 对于对于不同问题，可以采用不同编程模型，但是一定要注意语言本身计算模型是否适合。
+   * 内管理模型，以及函数callstack的实现模型可以更多的实现划模型。例如GPU的计算模型就不一样。指令集对应不同计算模型。
   
 AOSA
 * [x] [continus Integration](http://aosabook.org/en/integration.html)
