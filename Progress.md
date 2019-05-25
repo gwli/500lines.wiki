@@ -23,7 +23,12 @@
    * 并且比较好IO密集型与CPU密集型，采用方式不一样的。
    * 对于对于不同问题，可以采用不同编程模型，但是一定要注意语言本身计算模型是否适合。
    * 内管理模型，以及函数callstack的实现模型可以更多的实现划模型。例如GPU的计算模型就不一样。指令集对应不同计算模型。
-  
+* [x] [a python interpreter written in python](http://aosabook.org/en/500L/a-python-interpreter-written-in-python.html)
+   * 短短不到500行就把把一个stack_based 虚拟机的执行部分就给讲明白了。
+   * 明白了callstack的实现的原理以及function call实现的原理。同时也应该明白，这指示一个简单的起点，你是可以利用修改frame操作实现一些复杂的计算模型。
+   * 同时这也出一个hack解释器的办法，只需要修改你需要的，把不需要修改的还扔给CPython来执行。
+   * 同时也学会了 dis.dis模块的使用。
+
 AOSA
 * [x] [continus Integration](http://aosabook.org/en/integration.html)
    * 总结当下两种 master/slave,分布式 各自的优缺点
