@@ -28,6 +28,7 @@
    * 明白了callstack的实现的原理以及function call实现的原理。同时也应该明白，这指示一个简单的起点，你是可以利用修改frame操作实现一些复杂的计算模型。
    * 同时这也出一个hack解释器的办法，只需要修改你需要的，把不需要修改的还扔给CPython来执行。
    * 同时也学会了 dis.dis模块的使用。
+   * 同时你利用系统的堆与栈的管理模型，实现出来一个不一样的功能堆与栈，并且是自己管理的，这样增加了多overhead这是变化的，并且可以根据你应用要求性能决定如何减少这个overhead. 当然可以出一个JIT的编译器，把这个overhead给降下去。
 
 AOSA
 * [x] [continus Integration](http://aosabook.org/en/integration.html)
