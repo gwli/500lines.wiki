@@ -37,6 +37,28 @@
    * 讲解如何解决拼写错误的最简单方法
    * 最简单类型低套的方法。
    * 一个编程最基本的module模块单位是CPU的指令集，然asm code block. 再往上是是函数，类，module,以及package. 
+
+* [x] [a simple object model](http://aosabook.org/en/500L/a-simple-object-model.html)
+   * 同时一个语言来实现另一门语言，但是采用相同语法，可以必须写新的语法饰解析。
+   * 提供了两类实现机制 Method-Based Model,以及Attribute-Based Model. 其核心：
+      * 链表
+      * 调用的查找机制
+   * Meta-Object Protocols 机制的实现， 就像python里大量的__setattr__ 函数一样。 每一个相当于协议的接口。
+     ```python
+     class Class(Base):
+    ...
+
+    def method_resolution_order(self):
+        """ compute the method resolution order of the class """
+        if self.base_class is None:
+            return [self]
+        else:
+            return [self] + self.base_class.method_resolution_order()
+
+    def issubclass(self, cls):
+        """ is self a subclass of cls? """
+        return cls in self.method_resolution_order()
+     ```
 AOSA
 * [x] [continus Integration](http://aosabook.org/en/integration.html)
    * 总结当下两种 master/slave,分布式 各自的优缺点
