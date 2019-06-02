@@ -1,7 +1,7 @@
 500lines
 
-1. [x] [A Continuous Integration System](http://aosabook.org/en/500L/a-continuous-integration-system.html)
-1. [x] [contingent a fully dynamic build system](http://aosabook.org/en/500L/contingent-a-fully-dynamic-build-system.html)
+*  [x] [A Continuous Integration System](http://aosabook.org/en/500L/a-continuous-integration-system.html)
+*  [x] [contingent a fully dynamic build system](http://aosabook.org/en/500L/contingent-a-fully-dynamic-build-system.html)
    * 直接利用切面编程来动态捕捉到依赖关系，这一点这种编程技巧需要好好学习。
 * [x] [clustering-by-conensus](http://aosabook.org/en/500L/clustering-by-consensus.html)
    * 实现一个最简单的分布式网络共识的协议算法，这些是区域链中一个基本过程。
@@ -59,13 +59,15 @@
         """ is self a subclass of cls? """
         return cls in self.method_resolution_order()
      ```
-1 [x] [an event driven web framework](http://aosabook.org/en/500L/an-event-driven-web-framework.html)
+* [x] [an event driven web framework](http://aosabook.org/en/500L/an-event-driven-web-framework.html)
+
     * 用racket 语言实现一个event-driven server, write a web-based game prototyping tool. 
     * 这个对于游戏网络游戏特别有用，这个需要多大量的交互，并且还有广播，以及协同的机制。
     * 对于是对于未来的web steam gaming 是一个巨大的方向。
     * 最简单分界，那就是simulate与rendering分界。 
     * 或者就是传图片，这个带宽就很高要求了。
-
+* [x] [blockcode-a-visual-programming-toolkit](http://aosabook.org/en/500L/blockcode-a-visual-programming-toolkit.html)
+    * 用javascript 来实现一个可视化编程介面。
 AOSA
 * [x] [continus Integration](http://aosabook.org/en/integration.html)
    * 总结当下两种 master/slave,分布式 各自的优缺点
